@@ -80,3 +80,15 @@ Open http://localhost:3000 in your browser.
 4. Mark a movie as watched or unwatched
 5. Check that the chart updates
 6. Remove a movie from the watchlist
+
+## 7. Known Issues
+
+- The watchlist is shared between all users
+- Adding a movie that is already saved resets its watched status
+- The application is designed for desktop browsers and may not display correctly on mobile devices
+
+## 8. Future Development
+
+- Add user accounts and individual watchlists
+- Improve mobile compatibility
+- Add movie search filtering options

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Watchlist | ReelList</title>
+    <link rel="stylesheet" href="/css/style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js" defer></script>
+    <script src="/js/watchlist.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="/">ReelList</a>
+      <nav aria-label="Main navigation">
+        <a href="/">Home</a>
+        <a href="/discover.html">Discover</a>
+        <a href="/watchlist.html" class="active">My Watchlist</a>
+        <a href="/about.html">About</a>
+      </nav>
+    </header>
+    <main>
+      <h1>My Watchlist</h1>
+      <h2>Watchlist overview</h2>
+      <p id="watchlistSummary">Loading...</p>
+      <div class="chart-wrap">
+        <canvas
+          id="watchlistChart"
+          aria-label="Watched versus unwatched movies"
+        ></canvas>
+      </div>
+      <h2>Saved movies</h2>
+      <a href="/discover.html">Find more movies</a>
+      <p id="watchlistMessage" role="status"></p>
+      <section id="watchlistMovies" class="movie-grid"></section>
+    </main>
+  </body>
+</html>

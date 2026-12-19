@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Discover | ReelList</title>
+    <link rel="stylesheet" href="/css/style.css" />
+    <script src="/js/discover.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="/">ReelList</a>
+      <nav aria-label="Main navigation">
+        <a href="/">Home</a>
+        <a href="/discover.html" class="active">Discover</a>
+        <a href="/watchlist.html">My Watchlist</a>
+        <a href="/about.html">About</a>
+      </nav>
+    </header>
+    <main>
+      <h1>Discover movies</h1>
+      <p>Search for a movie and add it to your watchlist.</p>
+      <form id="searchForm">
+        <label for="movieSearch">Movie title</label>
+        <input id="movieSearch" type="search" required />
+        <button type="submit">Search</button>
+      </form>
+      <h2 id="resultsTitle">Popular movies</h2>
+      <p id="resultCount"></p>
+      <p id="discoverMessage" role="status"></p>
+      <section id="movieResults" class="movie-grid"></section>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home | ReelList</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+    <link rel="stylesheet" href="/css/style.css" />
+    <script
+      src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"
+      defer
+    ></script>
+    <script src="/js/index.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="/">ReelList</a>
+      <nav aria-label="Main navigation">
+        <a href="/" class="active">Home</a>
+        <a href="/discover.html">Discover</a>
+        <a href="/watchlist.html">My Watchlist</a>
+        <a href="/about.html">About</a>
+      </nav>
+    </header>
+    <main>
+      <h1>Welcome to ReelList</h1>
+      <p>
+        Discover movies, save them to your watchlist, and keep track of what you
+        have watched.
+      </p>
+      <a class="button" href="/discover.html">Explore movies</a>
+      <a class="button" href="/watchlist.html">View watchlist</a>
+      <h2>Popular movies</h2>
+      <div class="swiper popular-swiper">
+        <div class="swiper-wrapper" id="popularMovies"></div>
+      </div>
+      <div class="carousel-controls">
+        <button class="carousel-prev">Previous</button>
+        <button class="carousel-next">Next</button>
+      </div>
+      <p id="homeMessage" role="status"></p>
+    </main>
+  </body>
+</html>
